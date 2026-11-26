@@ -1,0 +1,125 @@
+2과: 가족의 변화 | Changes in the family | ការផ្លាស់ប្តូរនៃគ្រួសារ
+
+[어휘 | Vocabulary | វាក្យសព្ទ]
+# 단어 | English | ខ្មែរ | 예문 | Example (English) | ឧទាហរណ៍ (ខ្មែរ)
+대가족 | extended family | គ្រួសារធំ | 우리 집은 할아버지, 할머니와 함께 사는 대가족이에요. | My family is an extended family that lives with my grandparents. | គ្រួសារខ្ញុំជាគ្រួសារធំ ដែលរស់នៅជាមួយជីដូនជីតា។
+핵가족 | nuclear family | គ្រួសារតូច (ឪពុកម្តាយ និងកូន) | 요즘은 부모와 자녀만 사는 핵가족이 많아요. | These days there are many nuclear families with only parents and children. | សព្វថ្ងៃនេះ មានគ្រួសារតូចច្រើន ដែលរស់នៅតែឪពុកម្តាយ និងកូន។
+부모님을 모시다 | to live with and take care of one's parents | រស់នៅជាមួយ និងមើលថែឪពុកម្តាយ | 형은 결혼한 후에도 부모님을 모시고 살아요. | My older brother still lives with and takes care of our parents after getting married. | បងប្រុសខ្ញុំនៅតែរស់នៅមើលថែឪពុកម្តាយ ទោះបីរៀបការហើយក៏ដោយ។
+세대 | generation | ជំនាន់ | 우리 집에는 세 세대가 함께 살아요. | Three generations live together in our home. | ផ្ទះយើងមានបីជំនាន់រស់នៅជាមួយគ្នា។
+유대가 깊다 | to have a close bond | មានចំណងស្និទ្ធស្នាល | 우리 가족은 서로 유대가 깊어요. | My family members have a close bond with each other. | សមាជិកគ្រួសារខ្ញុំមានចំណងស្និទ្ធស្នាលនឹងគ្នា។
+분가하다 | to move out and set up a separate household | បែកចេញទៅរស់នៅដាច់ដោយឡែក | 결혼하고 나서 부모님 집에서 분가했어요. | After getting married, we moved out of my parents' house. | ក្រោយរៀបការ យើងបានបែកចេញពីផ្ទះឪពុកម្តាយទៅរស់នៅដាច់ដោយឡែក។
+가사를 분담하다 | to share the housework | ចែករំលែកការងារផ្ទះ | 우리 부부는 가사를 분담해요. 저는 요리하고 남편은 청소해요. | My spouse and I share the housework. I cook and my husband cleans. | ប្តីប្រពន្ធយើងចែករំលែកការងារផ្ទះ។ ខ្ញុំធ្វើម្ហូប ហើយប្តីខ្ញុំសម្អាតផ្ទះ។
+존중 | respect | ការគោរព | 가족끼리도 서로의 생각에 대한 존중이 필요해요. | Even within a family, respect for each other's opinions is needed. | សូម្បីតែក្នុងគ្រួសារ ក៏ត្រូវការការគោរពគំនិតរបស់គ្នាទៅវិញទៅមកដែរ។
+다문화 가족 | multicultural family | គ្រួសារពហុវប្បធម៌ | 한국에는 다문화 가족이 점점 늘고 있어요. | Multicultural families are increasing in Korea. | នៅកូរ៉េ គ្រួសារពហុវប្បធម៌កំពុងកើនឡើងជាលំដាប់។
+맞벌이 부부 | dual-income couple | ប្តីប្រពន្ធដែលធ្វើការទាំងពីរនាក់ | 맞벌이 부부라서 아이를 어린이집에 맡겨요. | We're a dual-income couple, so we leave our child at a daycare center. | យើងជាប្តីប្រពន្ធដែលធ្វើការទាំងពីរនាក់ ដូច្នេះយើងផ្ញើកូននៅមណ្ឌលថែទាំកុមារ។
+1인 가구 | single-person household | គ្រួសារមានសមាជិកម្នាក់ | 혼자 사는 1인 가구가 많아지고 있어요. | Single-person households are increasing. | គ្រួសារដែលរស់នៅម្នាក់ឯងកំពុងកើនឡើង។
+한 부모 가족 | single-parent family | គ្រួសារមានឪពុក ឬម្តាយតែម្នាក់ | 정부는 한 부모 가족에게 양육비를 지원해요. | The government gives child-rearing support to single-parent families. | រដ្ឋាភិបាលផ្តល់ជំនួយថ្លៃចិញ្ចឹមកូនដល់គ្រួសារដែលមានឪពុក ឬម្តាយតែម្នាក់។
+주말부부 | weekend couple (a married couple who live apart and meet on weekends) | ប្តីប្រពន្ធជួបគ្នាតែចុងសប្តាហ៍ | 남편이 지방에서 일해서 우리는 주말부부예요. | My husband works in another region, so we only see each other on weekends. | ប្តីខ្ញុំធ្វើការនៅខេត្ត ដូច្នេះយើងជួបគ្នាតែចុងសប្តាហ៍។
+독거노인 | elderly person living alone | មនុស្សចាស់រស់នៅម្នាក់ឯង | 자원봉사자들이 독거노인을 방문해서 도와드려요. | Volunteers visit and help elderly people who live alone. | អ្នកស្ម័គ្រចិត្តទៅសួរសុខទុក្ខ និងជួយមនុស្សចាស់ដែលរស់នៅម្នាក់ឯង។
+국제결혼 | international marriage | អាពាហ៍ពិពាហ៍អន្តរជាតិ | 저는 국제결혼을 해서 한국에 살고 있어요. | I married someone from another country and live in Korea. | ខ្ញុំរៀបការជាមួយជនជាតិផ្សេង ហើយរស់នៅកូរ៉េ។
+아이를 낳다 | to have a baby; to give birth | សម្រាលកូន | 언니가 지난달에 아이를 낳았어요. | My older sister had a baby last month. | បងស្រីខ្ញុំបានសម្រាលកូនកាលពីខែមុន។
+입양하다 | to adopt | សុំកូនចិញ្ចឹម | 그 부부는 아이를 입양해서 행복하게 살고 있어요. | That couple adopted a child and lives happily. | ប្តីប្រពន្ធនោះបានសុំកូនចិញ្ចឹម ហើយរស់នៅយ៉ាងសប្បាយ។
+독립하다 | to become independent; to move out on one's own | ឯករាជ្យ; ចេញទៅរស់នៅដោយខ្លួនឯង | 대학을 졸업하고 부모님 집에서 독립했어요. | After graduating from university, I moved out of my parents' house. | ក្រោយបញ្ចប់សាកលវិទ្យាល័យ ខ្ញុំចេញពីផ្ទះឪពុកម្តាយទៅរស់នៅដោយខ្លួនឯង។
+혼자 살다 | to live alone | រស់នៅម្នាក់ឯង | 저는 원룸에서 혼자 살아요. | I live alone in a studio apartment. | ខ្ញុំរស់នៅម្នាក់ឯងក្នុងបន្ទប់តូចមួយ។
+재혼하다 | to remarry | រៀបការម្តងទៀត | 그분은 몇 년 전에 재혼하셨어요. | That person remarried a few years ago. | អ្នកនោះបានរៀបការម្តងទៀតកាលពីប៉ុន្មានឆ្នាំមុន។
+중시하다 | to value; to consider important | ឱ្យតម្លៃ; ចាត់ទុកថាសំខាន់ | 한국 사람들은 가족을 중시해요. | Koreans place great value on family. | ជនជាតិកូរ៉េឱ្យតម្លៃខ្ពស់លើគ្រួសារ។
+증가하다 | to increase | កើនឡើង | 외국인 주민의 수가 매년 증가하고 있어요. | The number of foreign residents is increasing every year. | ចំនួនអ្នករស់នៅជាជនបរទេសកំពុងកើនឡើងជារៀងរាល់ឆ្នាំ។
+잔업 | overtime work | ការងារបន្ថែមម៉ោង | 오늘은 잔업이 있어서 늦게 퇴근해요. | I have overtime work today, so I'll leave work late. | ថ្ងៃនេះខ្ញុំមានការងារបន្ថែមម៉ោង ដូច្នេះចេញពីការងារយឺត។
+전망 | outlook; prospect | ទស្សនវិស័យ; ការព្យាករ | 내년 경제 전망이 밝아요. | The economic outlook for next year is bright. | ទស្សនវិស័យសេដ្ឋកិច្ចឆ្នាំក្រោយភ្លឺស្វាង។
+(수업에) 빠지다 | to miss; to skip (a class) | អវត្តមាន; រំលង (ថ្នាក់រៀន) | 아파서 어제 수업에 빠졌어요. | I was sick, so I missed class yesterday. | ខ្ញុំឈឺ ដូច្នេះម្សិលមិញខ្ញុំអវត្តមានពីថ្នាក់រៀន។
+복지 | welfare | សុខុមាលភាព | 이 회사는 직원 복지가 좋아요. | This company has good employee welfare benefits. | ក្រុមហ៊ុននេះមានសុខុមាលភាពល្អសម្រាប់បុគ្គលិក។
+지방 | the provinces; regions outside the capital | ខេត្ត; តំបន់ក្រៅរដ្ឋធានី | 지방에서 서울로 이사 온 사람이 많아요. | Many people have moved to Seoul from the provinces. | មានមនុស្សច្រើនផ្លាស់ពីខេត្តមករស់នៅសេអ៊ូល។
+식구 | family members (living together) | សមាជិកគ្រួសារ | 우리 집 식구는 모두 다섯 명이에요. | There are five people in my family. | គ្រួសារខ្ញុំមានសមាជិកសរុបប្រាំនាក់។
+육아 휴직을 내다 | to take parental leave | សុំច្បាប់ឈប់សម្រាកមើលកូន | 남편이 1년 동안 육아 휴직을 냈어요. | My husband took parental leave for a year. | ប្តីខ្ញុំបានសុំច្បាប់ឈប់សម្រាកមើលកូនរយៈពេលមួយឆ្នាំ។
+평등하다 | equal | ស្មើភាព | 부부는 평등한 관계여야 해요. | A married couple should have an equal relationship. | ប្តីប្រពន្ធគួរតែមានទំនាក់ទំនងស្មើភាពគ្នា។
+경제적인 부담 | financial burden | បន្ទុកផ្នែកសេដ្ឋកិច្ច | 아이 교육비가 큰 경제적인 부담이 돼요. | Children's education costs become a big financial burden. | ថ្លៃសិក្សាកូនក្លាយជាបន្ទុកសេដ្ឋកិច្ចដ៏ធំ។
+자체 | itself; in itself | ខ្លួនវាផ្ទាល់ | 한국어를 배우는 것 자체가 재미있어요. | Learning Korean is fun in itself. | ការរៀនភាសាកូរ៉េខ្លួនវាផ្ទាល់គឺសប្បាយហើយ។
+맏사위 | eldest son-in-law | កូនប្រសាប្រុសច្បង | 우리 형부는 이 집의 맏사위예요. | My older sister's husband is the eldest son-in-law in this family. | បងថ្លៃប្រុសខ្ញុំជាកូនប្រសាប្រុសច្បងក្នុងគ្រួសារនេះ។
+혼인율 | marriage rate | អត្រារៀបការ | 최근 혼인율이 계속 낮아지고 있어요. | The marriage rate has kept falling recently. | ថ្មីៗនេះ អត្រារៀបការកំពុងធ្លាក់ចុះជាបន្តបន្ទាប់។
+역대 | all-time; in history | ក្នុងប្រវត្តិសាស្ត្រ; គ្រប់ពេលកន្លងមក | 올해 여름은 역대 가장 더운 여름이었어요. | This summer was the hottest summer on record. | រដូវក្តៅឆ្នាំនេះ ក្តៅបំផុតក្នុងប្រវត្តិសាស្ត្រ។
+최저 | lowest; minimum | ទាបបំផុត | 출산율이 역대 최저를 기록했어요. | The birth rate hit an all-time low. | អត្រាកំណើតបានធ្លាក់ដល់កម្រិតទាបបំផុតក្នុងប្រវត្តិសាស្ត្រ។
+감소하다 | to decrease | ថយចុះ | 농촌 인구가 계속 감소하고 있어요. | The rural population keeps decreasing. | ចំនួនប្រជាជននៅជនបទកំពុងថយចុះជាបន្តបន្ទាប់។
+연령 | age | អាយុ | 이 프로그램은 연령에 상관없이 누구나 참여할 수 있어요. | Anyone can join this program regardless of age. | អ្នកណាក៏អាចចូលរួមកម្មវិធីនេះបាន ដោយមិនគិតពីអាយុ។
+이혼율 | divorce rate | អត្រាលែងលះ | 이혼율이 예전보다 높아졌어요. | The divorce rate is higher than before. | អត្រាលែងលះខ្ពស់ជាងមុន។
+가치관 | values; outlook on life | គុណតម្លៃ; ទស្សនៈ | 세대마다 가치관이 달라요. | Each generation has different values. | ជំនាន់នីមួយៗមានគុណតម្លៃខុសៗគ្នា។
+변화하다 | to change | ផ្លាស់ប្តូរ | 가족의 형태가 빠르게 변화하고 있어요. | The form of the family is changing quickly. | ទម្រង់គ្រួសារកំពុងផ្លាស់ប្តូរយ៉ាងលឿន។
+연속 | in a row; consecutive | ជាប់ៗគ្នា | 우리 팀이 3년 연속 우승했어요. | Our team won three years in a row. | ក្រុមយើងឈ្នះជើងឯកបីឆ្នាំជាប់ៗគ្នា។
+노후 | old age; one's later years | វ័យចំណាស់ | 노후를 위해 지금부터 저축하고 있어요. | I'm saving now for my old age. | ខ្ញុំកំពុងសន្សំលុយចាប់ពីឥឡូវ សម្រាប់វ័យចំណាស់។
+평균 수면 | average sleep | ការគេងជាមធ្យម | 제 평균 수면 시간은 6시간쯤이에요. | My average sleep time is about six hours. | ពេលគេងជាមធ្យមរបស់ខ្ញុំគឺប្រហែលប្រាំមួយម៉ោង។
+매출 | sales | ការលក់; ចំណូលពីការលក់ | 여름에는 아이스크림 매출이 늘어요. | Ice cream sales go up in summer. | នៅរដូវក្តៅ ការលក់ការ៉េមកើនឡើង។
+쑥쑥 | quickly (growing) | យ៉ាងលឿន (លូតលាស់) | 아이가 쑥쑥 자라요. | The child is growing up fast. | កូនកំពុងធំធាត់យ៉ាងលឿន។
+시행하다 | to implement; to put into effect | អនុវត្ត; ដាក់ឱ្យប្រើប្រាស់ | 다음 달부터 새 제도를 시행해요. | The new system takes effect next month. | ប្រព័ន្ធថ្មីនឹងដាក់ឱ្យអនុវត្តចាប់ពីខែក្រោយ។
+동행 | accompanying; going together | ការអមដំណើរ; ការទៅជាមួយ | 병원 동행 서비스를 신청했어요. | I applied for a hospital escort service. | ខ្ញុំបានដាក់ពាក្យសុំសេវាអមដំណើរទៅមន្ទីរពេទ្យ។
+쌍 | pair; couple | គូ | 공원에서 산책하는 부부 두 쌍을 만났어요. | I met two couples taking a walk in the park. | ខ្ញុំបានជួបប្តីប្រពន្ធពីរគូដែលកំពុងដើរលេងនៅសួនច្បារ។
+사물 인터넷 | Internet of Things (IoT) | អ៊ីនធឺណិតនៃវត្ថុ (IoT) | 사물 인터넷으로 밖에서도 에어컨을 켤 수 있어요. | With IoT, you can turn on the air conditioner even from outside. | តាមរយៈ IoT អ្នកអាចបើកម៉ាស៊ីនត្រជាក់បាន សូម្បីតែពេលនៅខាងក្រៅ។
+감지되다 | to be detected | ត្រូវបានចាប់សញ្ញា; ត្រូវបានរកឃើញ | 움직임이 감지되면 불이 켜져요. | The light turns on when movement is detected. | ពេលចាប់បានចលនា ភ្លើងនឹងបើកឡើង។
+싱글족 | singles (people who live single) | អ្នកនៅលីវ | 싱글족을 위한 1인용 메뉴가 많아졌어요. | There are more single-portion menus for singles. | មានម្ហូបសម្រាប់មនុស្សម្នាក់ច្រើនជាងមុន សម្រាប់អ្នកនៅលីវ។
+불가피 | unavoidable; inevitable | ជៀសមិនរួច | 비 때문에 일정 변경이 불가피해요. | Because of the rain, a schedule change is unavoidable. | ដោយសារភ្លៀង ការផ្លាស់ប្តូរកាលវិភាគគឺជៀសមិនរួច។
+목숨을 구하다 | to save a life | សង្គ្រោះជីវិត | 소방관이 불 속에서 아이의 목숨을 구했어요. | A firefighter saved a child's life from the fire. | អ្នកពន្លត់អគ្គិភ័យបានសង្គ្រោះជីវិតក្មេងម្នាក់ពីភ្លើង។
+외벌이 | single-income (household) | រកចំណូលតែម្នាក់ (ក្នុងគ្រួសារ) | 외벌이 가정은 생활비를 아껴야 해요. | Single-income households have to save on living expenses. | គ្រួសារដែលរកចំណូលតែម្នាក់ ត្រូវសន្សំសំចៃថ្លៃចំណាយប្រចាំថ្ងៃ។
+차지하다 | to take up; to account for | កាន់កាប់; មានចំណែក | 1인 가구가 전체 가구의 30% 이상을 차지해요. | Single-person households account for over 30% of all households. | គ្រួសារមានសមាជិកម្នាក់ មានចំណែកលើសពី 30% នៃគ្រួសារទាំងអស់។
+고령화 | population aging | ភាពចាស់ជរានៃប្រជាជន | 고령화로 노인 복지가 중요해졌어요. | With population aging, welfare for the elderly has become important. | ដោយសារប្រជាជនកាន់តែចាស់ សុខុមាលភាពមនុស្សចាស់បានក្លាយជារឿងសំខាន់។
+꼽다 | to name (as); to pick | ចាត់ទុក; លើកឡើងថាជា | 많은 사람들이 저출산을 가장 큰 사회 문제로 꼽아요. | Many people name the low birth rate as the biggest social problem. | មនុស្សជាច្រើនចាត់ទុកអត្រាកំណើតទាបជាបញ្ហាសង្គមធំបំផុត។
+등장하다 | to appear; to emerge | លេចឡើង | 새로운 형태의 가족이 등장했어요. | New forms of family have appeared. | ទម្រង់គ្រួសារថ្មីៗបានលេចឡើង។
+생필품 | daily necessities | របស់របរប្រើប្រាស់ប្រចាំថ្ងៃ | 마트에서 휴지, 세제 같은 생필품을 샀어요. | I bought daily necessities like tissues and detergent at the supermarket. | ខ្ញុំបានទិញរបស់របរប្រើប្រាស់ប្រចាំថ្ងៃ ដូចជាក្រដាសអនាម័យ និងសាប៊ូបោកខោអាវ នៅផ្សារទំនើប។
+규모 | scale; size | ទំហំ; កម្រិត | 이 회사는 규모가 작지만 월급이 많아요. | This company is small, but the salary is high. | ក្រុមហ៊ុននេះមានទំហំតូច ប៉ុន្តែប្រាក់ខែខ្ពស់។
+전통적 | traditional | តាមប្រពៃណី | 전통적인 가족은 여러 세대가 함께 살았어요. | In traditional families, several generations lived together. | ក្នុងគ្រួសារតាមប្រពៃណី ជំនាន់ច្រើនរស់នៅជាមួយគ្នា។
+정책 | policy | គោលនយោបាយ | 정부는 새로운 주거 정책을 발표했어요. | The government announced a new housing policy. | រដ្ឋាភិបាលបានប្រកាសគោលនយោបាយលំនៅដ្ឋានថ្មី។
+개선하다 | to improve | កែលម្អ | 근무 환경을 개선해야 해요. | The working environment needs to be improved. | ត្រូវកែលម្អបរិស្ថានការងារ។
+주거 | housing; residence | លំនៅដ្ឋាន | 청년들을 위한 주거 지원이 늘었어요. | Housing support for young people has increased. | ជំនួយលំនៅដ្ឋានសម្រាប់យុវជនបានកើនឡើង។
+지원 | support; aid | ការគាំទ្រ; ជំនួយ | 정부의 지원을 받아서 창업했어요. | I started a business with government support. | ខ្ញុំបានចាប់ផ្តើមអាជីវកម្ម ដោយទទួលបានជំនួយពីរដ្ឋាភិបាល។
+세심하다 | attentive; careful (to detail) | យកចិត្តទុកដាក់; ល្អិតល្អន់ | 노인에게는 세심한 관심이 필요해요. | Elderly people need attentive care. | មនុស្សចាស់ត្រូវការការយកចិត្តទុកដាក់យ៉ាងល្អិតល្អន់។
+시급하다 | urgent | បន្ទាន់ | 저출산 문제 해결이 시급해요. | Solving the low birth rate problem is urgent. | ការដោះស្រាយបញ្ហាអត្រាកំណើតទាបគឺជារឿងបន្ទាន់។
+시급 | hourly wage; urgency | ប្រាក់ឈ្នួលគិតម៉ោង; ភាពបន្ទាន់ | 이 아르바이트는 시급이 높아요. | This part-time job pays a high hourly wage. | ការងារក្រៅម៉ោងនេះ ប្រាក់ឈ្នួលគិតម៉ោងខ្ពស់។
+가계부 | household account book | សៀវភៅកត់ត្រាចំណាយគ្រួសារ | 매일 가계부를 쓰면서 돈을 아껴요. | I save money by keeping a household account book every day. | ខ្ញុំសន្សំលុយ ដោយកត់ត្រាចំណាយក្នុងសៀវភៅគ្រួសាររាល់ថ្ងៃ។
+지출 | expenses; spending | ការចំណាយ | 이번 달은 지출이 너무 많았어요. | My expenses were too high this month. | ខែនេះខ្ញុំចំណាយច្រើនពេក។
+두렵다 | afraid; fearful | ខ្លាច; ភ័យ | 혼자 아이를 키우는 것이 두려웠어요. | I was afraid of raising a child alone. | ខ្ញុំខ្លាចការចិញ្ចឹមកូនម្នាក់ឯង។
+상승 | rise; increase | ការកើនឡើង | 물가 상승으로 생활비가 많이 들어요. | Living costs are high because of rising prices. | ដោយសារតម្លៃទំនិញកើនឡើង ថ្លៃចំណាយប្រចាំថ្ងៃខ្ពស់។
+접종 | vaccination | ការចាក់វ៉ាក់សាំង | 아이의 예방 접종 날짜를 확인했어요. | I checked the date of my child's vaccination. | ខ្ញុំបានពិនិត្យថ្ងៃចាក់វ៉ាក់សាំងការពាររបស់កូន។
+출산 장려 정책 | policy to encourage childbirth | គោលនយោបាយលើកទឹកចិត្តឱ្យមានកូន | 출산 장려 정책으로 출산 축하금을 받았어요. | I received a childbirth bonus through the policy to encourage childbirth. | ខ្ញុំទទួលបានប្រាក់អបអរកំណើតកូន តាមគោលនយោបាយលើកទឹកចិត្តឱ្យមានកូន។
+신문 | newspaper | កាសែត | 아침마다 신문을 읽어요. | I read the newspaper every morning. | ខ្ញុំអានកាសែតរៀងរាល់ព្រឹក។
+전체 | whole; total | ទាំងមូល; សរុប | 전체 학생 중 절반이 외국인이에요. | Half of all the students are foreigners. | ពាក់កណ្តាលនៃសិស្សទាំងអស់ជាជនបរទេស។
+원인 | cause | មូលហេតុ | 사고의 원인을 조사하고 있어요. | They're investigating the cause of the accident. | គេកំពុងស៊ើបអង្កេតមូលហេតុនៃគ្រោះថ្នាក់។
+끌다 | to pull; to draw (attention) | ទាញ; ទាក់ទាញ | 그 광고가 사람들의 관심을 끌었어요. | That ad drew people's attention. | ការផ្សាយពាណិជ្ជកម្មនោះបានទាក់ទាញចំណាប់អារម្មណ៍មនុស្ស។
+장보기 | grocery shopping | ការទិញម្ហូបអាហារ; ការដើរផ្សារ | 요즘은 온라인 장보기가 편해요. | These days online grocery shopping is convenient. | សព្វថ្ងៃ ការទិញម្ហូបអាហារតាមអនឡាញងាយស្រួល។
+대여 | rental; lending | ការជួល; ការខ្ចី | 도서관에서 노트북 대여 서비스를 해요. | The library offers a laptop lending service. | បណ្ណាល័យមានសេវាខ្ចីកុំព្យូទ័រយួរដៃ។
+형태 | form; type | ទម្រង់ | 가족의 형태가 다양해졌어요. | Family forms have become diverse. | ទម្រង់គ្រួសារកាន់តែចម្រុះ។
+돌봄 | care | ការថែទាំ | 맞벌이 가정을 위한 아이 돌봄 서비스가 있어요. | There is a childcare service for dual-income families. | មានសេវាថែទាំកុមារសម្រាប់គ្រួសារដែលឪពុកម្តាយធ្វើការទាំងពីរនាក់។
+저출산 | low birth rate | អត្រាកំណើតទាប | 저출산은 한국의 큰 사회 문제예요. | The low birth rate is a big social problem in Korea. | អត្រាកំណើតទាបគឺជាបញ្ហាសង្គមដ៏ធំនៅកូរ៉េ។
+합계 | total; sum (합계 출산율: total fertility rate) | សរុប | 이번 달 지출 합계를 계산해 봤어요. | I calculated the total of this month's expenses. | ខ្ញុំបានគណនាចំណាយសរុបនៃខែនេះ។
+지속적으로 | continuously; steadily | ជាបន្តបន្ទាប់ | 외국인 학생 수가 지속적으로 늘고 있어요. | The number of international students is steadily increasing. | ចំនួននិស្សិតបរទេសកំពុងកើនឡើងជាបន្តបន្ទាប់។
+채 | not even; not quite (with a negative) | មិនទាន់ដល់ផង | 한국에 온 지 채 1년이 안 됐어요. | It hasn't even been a year since I came to Korea. | ខ្ញុំមកកូរ៉េមិនទាន់ដល់មួយឆ្នាំផង។
+현상 | phenomenon | បាតុភូត | 결혼을 늦게 하는 현상이 늘고 있어요. | The phenomenon of marrying late is growing. | បាតុភូតរៀបការយឺតកំពុងកើនឡើង។
+단축 | reduction; shortening | ការកាត់បន្ថយ | 아이가 어려서 근무 시간 단축을 신청했어요. | My child is young, so I applied for reduced working hours. | កូនខ្ញុំនៅតូច ដូច្នេះខ្ញុំបានស្នើសុំកាត់បន្ថយម៉ោងធ្វើការ។
+양육 수당 | child-rearing allowance | ប្រាក់ឧបត្ថម្ភចិញ្ចឹមកូន | 아이를 집에서 키우면 양육 수당을 받을 수 있어요. | If you raise your child at home, you can receive a child-rearing allowance. | បើចិញ្ចឹមកូននៅផ្ទះ អ្នកអាចទទួលបានប្រាក់ឧបត្ថម្ភចិញ្ចឹមកូន។
+난임 부부 | couple with infertility | ប្តីប្រពន្ធដែលពិបាកមានកូន | 난임 부부를 위한 지원이 늘었어요. | Support for couples with infertility has increased. | ជំនួយសម្រាប់ប្តីប្រពន្ធដែលពិបាកមានកូនបានកើនឡើង។
+시술비 | cost of a medical procedure | ថ្លៃព្យាបាល (នីតិវិធីវេជ្ជសាស្ត្រ) | 정부에서 시술비 일부를 지원해 줘요. | The government covers part of the cost of the procedure. | រដ្ឋាភិបាលជួយចេញថ្លៃព្យាបាលមួយផ្នែក។
+공공요금 | public utility charges | ថ្លៃសេវាសាធារណៈ (ទឹក ភ្លើង ...) | 다자녀 가정은 공공요금을 할인받을 수 있어요. | Families with many children can get discounts on utility bills. | គ្រួសារដែលមានកូនច្រើនអាចទទួលបានការបញ្ចុះតម្លៃថ្លៃសេវាសាធារណៈ។
+연령별 | by age | តាមអាយុ | 연령별로 필요한 예방 접종이 달라요. | The vaccinations you need differ by age. | វ៉ាក់សាំងដែលត្រូវការខុសគ្នាតាមអាយុ។
+분야별 | by field; by area | តាមវិស័យ | 정부 지원 서비스를 분야별로 찾아볼 수 있어요. | You can look up government support services by field. | អ្នកអាចស្វែងរកសេវាជំនួយរបស់រដ្ឋាភិបាលតាមវិស័យ។
+생애 | lifetime; life | មួយជីវិត; ជីវិត | 결혼은 생애에서 중요한 일 중 하나예요. | Marriage is one of the important events in life. | អាពាហ៍ពិពាហ៍គឺជារឿងសំខាន់មួយក្នុងជីវិត។
+주기별 | by cycle; by stage | តាមវដ្ត; តាមដំណាក់កាល | 생애 주기별 서비스를 안내받았어요. | I was given information about services for each stage of life. | ខ្ញុំបានទទួលព័ត៌មានអំពីសេវាតាមដំណាក់កាលនីមួយៗនៃជីវិត។
+정책정보 | policy information | ព័ត៌មានគោលនយោបាយ | 정부24에서 출산 지원 정책정보를 찾아봤어요. | I looked up policy information on childbirth support on Government24. | ខ្ញុំបានស្វែងរកព័ត៌មានគោលនយោបាយជំនួយការសម្រាលកូននៅលើ Government24។
+기관정보 | information about government agencies | ព័ត៌មានស្ថាប័ន | 기관정보 메뉴에서 가까운 주민센터 전화번호를 찾았어요. | I found the phone number of a nearby community center in the agency information menu. | ខ្ញុំបានរកឃើញលេខទូរស័ព្ទរបស់មណ្ឌលសេវាសហគមន៍ដែលនៅជិត ក្នុងម៉ឺនុយព័ត៌មានស្ថាប័ន។
+생애주기 | life cycle; stages of life | វដ្តជីវិត; ដំណាក់កាលនៃជីវិត | 생애주기에 따라 받을 수 있는 서비스가 달라요. | The services you can receive differ by stage of life. | សេវាដែលអ្នកអាចទទួលបាន ខុសគ្នាតាមដំណាក់កាលនៃជីវិត។
+꾸러미 서비스 | bundled services (a package of related services) | សេវាជាកញ្ចប់ | 출산 꾸러미 서비스로 여러 지원을 한 번에 신청했어요. | With the childbirth service bundle, I applied for several kinds of support at once. | តាមរយៈសេវាជាកញ្ចប់សម្រាប់ការសម្រាលកូន ខ្ញុំបានដាក់ពាក្យសុំជំនួយច្រើនប្រភេទក្នុងពេលតែមួយ។
+영유아 | infants and toddlers | ទារក និងកុមារតូច | 영유아: 행복출산, 유치원, 어린이집 등 | Infants and toddlers: Happy Birth (one-stop childbirth service), kindergarten, daycare center, etc. | ទារក និងកុមារតូច៖ សេវាសម្រាលកូនរីករាយ (Happy Birth) សាលាមត្តេយ្យ មណ្ឌលថែទាំកុមារ ជាដើម។
+아동청소년 | children and teenagers | កុមារ និងយុវវ័យ | 아동청소년: 취학, 초중등교육 등 | Children and teenagers: starting school, elementary and secondary education, etc. | កុមារ និងយុវវ័យ៖ ការចូលរៀន ការអប់រំបឋមសិក្សា និងមធ្យមសិក្សា ជាដើម។
+청년 | young adults | យុវជន | 청년: 일자리, 학업지원 등 | Young adults: jobs, study support, etc. | យុវជន៖ ការងារ ជំនួយការសិក្សា ជាដើម។
+중장년 | middle-aged people | មនុស្សវ័យកណ្តាល | 중장년: 주택마련, 이사, 가족건강 등 | Middle-aged people: getting a home, moving house, family health, etc. | មនុស្សវ័យកណ្តាល៖ ការរកផ្ទះ ការផ្លាស់ផ្ទះ សុខភាពគ្រួសារ ជាដើម។
+어르신 | seniors; elderly people (honorific) | មនុស្សចាស់ (ពាក្យគួរសម) | 어르신: 안심상속, 의료돌봄 등 | Seniors: Safe Inheritance (one-stop inheritance service), medical care, etc. | មនុស្សចាស់៖ សេវាមរតកសុវត្ថិភាព (Safe Inheritance) ការថែទាំវេជ្ជសាស្ត្រ ជាដើម។
+
+[예문 | Example sentences | ប្រយោគឧទាហរណ៍]
+대가족은 1) 부모님을 모시고 살다. 2) 여러 세대가 함께 살다. 3) 가족 간의 유대가 깊다. 4) 집안의 중요한 일은 어른들이 결정하다. | An extended family: 1) lives with and takes care of the parents, 2) several generations live together, 3) family members have a close bond, 4) the elders decide important family matters. | គ្រួសារធំ៖ 1) រស់នៅជាមួយ និងមើលថែឪពុកម្តាយ 2) ជំនាន់ច្រើនរស់នៅជាមួយគ្នា 3) សមាជិកគ្រួសារមានចំណងស្និទ្ធស្នាល 4) មនុស្សចាស់ជាអ្នកសម្រេចរឿងសំខាន់ៗក្នុងគ្រួសារ។
+핵가족은 1) 분가해서 살다. 2) 가사를 분담하다. 3) 각자의 생활을 존중받다. 4) 집안의 중요한 일은 가족이 함께 결정하다. | A nuclear family: 1) lives apart from the parents, 2) shares the housework, 3) each person's life is respected, 4) the family decides important matters together. | គ្រួសារតូច៖ 1) បែកចេញទៅរស់នៅដាច់ដោយឡែក 2) ចែករំលែកការងារផ្ទះ 3) ជីវិតផ្ទាល់ខ្លួនរបស់ម្នាក់ៗត្រូវបានគោរព 4) គ្រួសារសម្រេចរឿងសំខាន់ៗជាមួយគ្នា។
+
+1인 가구 증가로 소포장 식품 매출 쑥쑥: 요즘 혼자 사는 사람들이 많아지면서 마트나 편의점의 소포장된 식품 판매량이 늘고 있다. | "Sales of small-package food soar as single-person households grow": As more people live alone these days, sales of small-packaged food at supermarkets and convenience stores are rising. | "ការលក់អាហារវេចខ្ចប់តូចៗកើនឡើងយ៉ាងលឿន ដោយសារគ្រួសារមានសមាជិកម្នាក់កើនឡើង"៖ សព្វថ្ងៃនេះ ដោយសារមនុស្សរស់នៅម្នាក់ឯងកាន់តែច្រើន ការលក់អាហារវេចខ្ចប់តូចៗនៅផ្សារទំនើប និងហាងទំនិញងាយស្រួល កំពុងកើនឡើង។
+신혼부부 열 쌍 중 네 쌍 "애 안 낳아요": 신혼부부 10쌍 중 4쌍은 아이를 낳지 않는 것으로 조사됐다. 외벌이일수록, 자기 집을 가졌을수록 더 많은 아이를 낳는 것으로 나타났다. | "Four in ten newlywed couples: 'We're not having kids'": A survey found that 4 out of 10 newlywed couples have no children. Single-income couples and couples who own their home were found to have more children. | "ប្តីប្រពន្ធថ្មីបួនគូក្នុងចំណោមដប់គូ៖ 'យើងមិនបង្កើតកូនទេ'"៖ ការស្ទង់មតិបង្ហាញថា ប្តីប្រពន្ធថ្មី 4 គូក្នុងចំណោម 10 គូ មិនមានកូនទេ។ គ្រួសារដែលរកចំណូលតែម្នាក់ និងគ្រួសារដែលមានផ្ទះផ្ទាល់ខ្លួន មានកូនច្រើនជាង។
+맞벌이 부부, 아픈 아이 어떡하죠?: 아픈 자녀와 병원 동행이 어려운 부모를 위해 아이를 데리고 병원에 가 주는 서비스를 시행할 예정이다. 진료뿐만 아니라 검진, 예방 접종도 동행 서비스가 가능하다. | "Dual-income couples: what do we do when our child is sick?": A service will be launched that takes children to the hospital for parents who find it hard to go with a sick child. The escort service covers not only treatment but also checkups and vaccinations. | "ប្តីប្រពន្ធធ្វើការទាំងពីរនាក់ តើធ្វើយ៉ាងណាពេលកូនឈឺ?"៖ នឹងមានសេវាជូនកូនទៅមន្ទីរពេទ្យ សម្រាប់ឪពុកម្តាយដែលពិបាកទៅជាមួយកូនឈឺ។ សេវាអមដំណើរនេះ មិនត្រឹមតែសម្រាប់ការព្យាបាលប៉ុណ្ណោះទេ ថែមទាំងសម្រាប់ការពិនិត្យសុខភាព និងការចាក់វ៉ាក់សាំងផងដែរ។
+늘어나는 싱글족, 사회 변화 불가피: 이렇게 혼자 사는 가구가 점점 늘어나면 우리 사회에 크고 작은 변화가 생길 수밖에 없을 것이다. | "More and more singles: social change is inevitable": If households of people living alone keep increasing like this, big and small changes in our society are bound to happen. | "អ្នកនៅលីវកាន់តែច្រើន ការផ្លាស់ប្តូរសង្គមជៀសមិនរួច"៖ បើគ្រួសារដែលរស់នៅម្នាក់ឯងនៅតែកើនឡើងបែបនេះ សង្គមយើងនឹងមានការផ្លាស់ប្តូរធំតូចជាមិនខាន។
+2년간 독거노인 65명 목숨 구한 사물 인터넷: ○○시는 사물 인터넷 기기를 활용해 일정 시간 동안 움직임이 감지되지 않을 경우 즉시 방문하거나 119에 신고하고 있다. | "IoT saved the lives of 65 elderly people living alone in 2 years": ○○ City uses IoT devices; if no movement is detected for a set time, it visits right away or calls 119. | "IoT បានសង្គ្រោះជីវិតមនុស្សចាស់រស់នៅម្នាក់ឯង 65 នាក់ក្នុងរយៈពេល 2 ឆ្នាំ"៖ ទីក្រុង ○○ ប្រើឧបករណ៍ IoT ហើយបើមិនចាប់បានចលនាក្នុងរយៈពេលកំណត់ទេ គេនឹងចុះទៅពិនិត្យភ្លាម ឬរាយការណ៍ទៅលេខ 119។
+
+[참고 | Notes | កំណត់សម្គាល់]
+한국 사회가 안고 있는 큰 문제 중의 하나는 저출산 문제이다. 한국의 합계 출산율은 지속적으로 감소하여 2019년 현재, 1명이 채 되지 않는다. 저출산 현상이 지속되면 경제 활동 인구가 감소하고 노인 부양 부담이 커지는 등의 문제가 발생한다. 이에 정부와 각 지방 자치 단체에서는 출산율을 높이기 위해 출산 장려 정책을 실시하고 있다. | One of the big problems Korean society faces is the low birth rate. Korea's total fertility rate has kept falling and, as of 2019, is not even 1. If the low birth rate continues, problems arise such as a shrinking working population and a heavier burden of supporting the elderly. So the government and local governments are carrying out policies to encourage childbirth and raise the birth rate. | បញ្ហាធំមួយដែលសង្គមកូរ៉េកំពុងប្រឈម គឺបញ្ហាអត្រាកំណើតទាប។ អត្រាកំណើតសរុបរបស់កូរ៉េបានថយចុះជាបន្តបន្ទាប់ ហើយគិតត្រឹមឆ្នាំ 2019 មិនដល់ 1 ផង។ បើអត្រាកំណើតទាបនៅតែបន្ត នឹងកើតមានបញ្ហាដូចជា ចំនួនប្រជាជនសកម្មផ្នែកសេដ្ឋកិច្ចថយចុះ និងបន្ទុកមើលថែមនុស្សចាស់កាន់តែធ្ងន់។ ហេតុនេះ រដ្ឋាភិបាល និងរដ្ឋបាលមូលដ្ឋាននីមួយៗ កំពុងអនុវត្តគោលនយោបាយលើកទឹកចិត្តឱ្យមានកូន ដើម្បីបង្កើនអត្រាកំណើត។
+출산 장려 정책은 다양하므로 자신에게 맞는 혜택을 선택하여 지원받을 수 있다. 대표적인 출산 장려 정책으로는 출산 휴가, 출산 축하금 지급, 다자녀 혜택, 육아 휴직, 육아를 위한 근로 시간 단축, 양육 수당 지원, 임신·출산 진료비 지원, 난임 부부 시술비 지원, 공공요금 할인 등이 있다. 이러한 혜택은 지방 자치 단체별로 차이가 있으므로 거주하고 있는 지역의 혜택을 꼼꼼히 살펴보는 것이 좋다. | There are many policies to encourage childbirth, so you can choose the benefits that suit you. Typical ones include maternity leave, childbirth bonuses, benefits for families with many children, parental leave, shorter working hours for childcare, child-rearing allowances, support for pregnancy and childbirth medical costs, support for infertility treatment costs and discounts on utility bills. These benefits differ by local government, so it's good to check carefully what your area offers. | គោលនយោបាយលើកទឹកចិត្តឱ្យមានកូនមានច្រើនប្រភេទ ដូច្នេះអ្នកអាចជ្រើសរើសអត្ថប្រយោជន៍ដែលសមស្របនឹងខ្លួន។ គោលនយោបាយសំខាន់ៗរួមមាន ច្បាប់សម្រាកលំហែមាតុភាព ប្រាក់អបអរកំណើតកូន អត្ថប្រយោជន៍សម្រាប់គ្រួសារមានកូនច្រើន ច្បាប់ឈប់សម្រាកមើលកូន ការកាត់បន្ថយម៉ោងធ្វើការដើម្បីមើលកូន ប្រាក់ឧបត្ថម្ភចិញ្ចឹមកូន ជំនួយថ្លៃពិនិត្យពេលមានផ្ទៃពោះ និងសម្រាលកូន ជំនួយថ្លៃព្យាបាលសម្រាប់ប្តីប្រពន្ធដែលពិបាកមានកូន និងការបញ្ចុះតម្លៃថ្លៃសេវាសាធារណៈ។ អត្ថប្រយោជន៍ទាំងនេះខុសគ្នាតាមរដ្ឋបាលមូលដ្ឋាននីមួយៗ ដូច្នេះគួរពិនិត្យឱ្យបានល្អិតល្អន់នូវអត្ថប្រយោជន៍នៅតំបន់ដែលអ្នករស់នៅ។
+"정부24" 누리집(www.gov.kr)에서 연령별, 분야별, 지역별로 생애 주기별 서비스를 안내받을 수 있다. | On the "Government24" website (www.gov.kr), you can find services by age, by field, by region and by life stage. | នៅលើគេហទំព័រ "Government24" (www.gov.kr) អ្នកអាចស្វែងរកព័ត៌មានសេវាតាមអាយុ តាមវិស័យ តាមតំបន់ និងតាមដំណាក់កាលនៃជីវិត។

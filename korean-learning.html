@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <script>
+    // Apply the saved (or system) colour theme before the page is drawn.
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <title data-i18n="title_kl">Korean KIIP Vocabulary – Siekny Hor</title>
+  <meta name="description" content="KIIP (사회통합프로그램) Korean vocabulary for levels 0 to 5, grouped by textbook unit, with flashcards, a quiz, typing practice and a matching game.">
+  <!-- Link previews (LinkedIn, KakaoTalk, messengers) -->
+  <link rel="canonical" href="https://siekny.github.io/korean-learning">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Siekny Hor">
+  <meta property="og:title" content="Korean KIIP Vocabulary – Siekny Hor">
+  <meta property="og:description" content="KIIP (사회통합프로그램) Korean vocabulary for levels 0 to 5, grouped by textbook unit, with flashcards, a quiz, typing practice and a matching game.">
+  <meta property="og:url" content="https://siekny.github.io/korean-learning">
+  <meta name="twitter:card" content="summary">
+  <meta name="keywords" content="KIIP, 사회통합프로그램, Korean vocabulary, 한국어 어휘, flashcards, 중급 2, Korean Immigration and Integration Program">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Noto+Sans:wght@400;500;600;700&family=Questrial:wght@400&family=Noto+Sans+Khmer:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/korean-learning.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: EasyFolio
+  * Template URL: https://bootstrapmade.com/easyfolio-bootstrap-portfolio-template/
+  * Updated: Feb 21 2025 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="korean-learning-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div
+      class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="sitename" data-i18n="logo">SNH</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index" data-i18n="nav_home">Home</a></li>
+          <li><a href="index#about" data-i18n="nav_about">About</a></li>
+          <li><a href="index#resume" data-i18n="nav_resume">Resume</a></li>
+          <li><a href="index#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
+          <li><a href="index#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-actions d-flex align-items-center">
+        <div class="lang-switcher d-flex align-items-center">
+          <button class="lang-btn" data-lang="km" lang="km">ខ្មែរ</button>
+          <span class="lang-divider">|</span>
+          <button class="lang-btn active" data-lang="en" lang="en">English</button>
+          <span class="lang-divider">|</span>
+          <button class="lang-btn" data-lang="ko" lang="ko">한국어</button>
+        </div>
+
+        <button type="button" class="theme-toggle" aria-label="Dark mode" title="Dark mode" aria-pressed="false"
+          data-i18n-aria="theme_toggle" data-i18n-title="theme_toggle">
+          <i class="bi bi-moon-stars" aria-hidden="true"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title">
+      <div class="breadcrumbs">
+        <nav aria-label="breadcrumb" data-i18n-aria="aria_breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index"><i class="bi bi-house"></i> <span data-i18n="breadcrumb_home">Home</span></a></li>
+            <li class="breadcrumb-item active current" data-i18n="kl_breadcrumb">Korean Learning</li>
+          </ol>
+        </nav>
+      </div>
+
+      <div class="title-wrapper">
+        <h1 data-i18n="kl_heading">Korean KIIP Vocabulary</h1>
+        <p data-i18n="kl_subtitle">Vocabulary for every unit of the KIIP (사회통합프로그램) Korean textbooks, levels 0 to 5. Study it with flashcards, a quiz, typing practice and a matching game.</p>
+      </div>
+    </div><!-- End Page Title -->
+
+    <section class="section kl-page">
+      <div class="container">
+
+        <!-- Which words: level, unit, search, filter -->
+        <div class="kl-picker">
+          <div id="kl-levels" class="kl-levels" role="group" aria-label="Level" data-i18n-aria="kl_levels_label"></div>
+
+          <div class="kl-filters">
+            <label class="kl-field">
+              <span class="kl-field-label" data-i18n="kl_unit_label">Unit</span>
+              <select id="kl-unit" class="kl-select"></select>
+            </label>
+            <label class="kl-field kl-field--search">
+              <span class="kl-field-label" data-i18n="kl_search_label">Search</span>
+              <span class="kl-search-wrap">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <input id="kl-search" class="kl-search" type="search" placeholder="Search Korean or English"
+                  data-i18n-placeholder="kl_search_ph" autocomplete="off" spellcheck="false">
+              </span>
+            </label>
+            <label class="kl-field">
+              <span class="kl-field-label" data-i18n="kl_show_label">Show</span>
+              <select id="kl-show" class="kl-select">
+                <option value="all" data-i18n="kl_show_all">All words</option>
+                <option value="starred" data-i18n="kl_show_starred">Starred</option>
+                <option value="learning" data-i18n="kl_show_learning">Not known yet</option>
+              </select>
+            </label>
+            <p id="kl-count" class="kl-count" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <!-- How to study: mode and direction -->
+        <div class="kl-study">
+          <div class="kl-toolbar">
+            <div class="kl-modes" role="group" aria-label="Study mode" data-i18n-aria="kl_modes_label">
+              <button type="button" class="kl-mode" data-mode="cards" aria-pressed="true"><i class="bi bi-collection" aria-hidden="true"></i> <span data-i18n="kl_mode_cards">Flashcards</span></button>
+              <button type="button" class="kl-mode" data-mode="quiz" aria-pressed="false"><i class="bi bi-ui-checks-grid" aria-hidden="true"></i> <span data-i18n="kl_mode_quiz">Quiz</span></button>
+              <button type="button" class="kl-mode" data-mode="write" aria-pressed="false"><i class="bi bi-pencil" aria-hidden="true"></i> <span data-i18n="kl_mode_write">Write</span></button>
+              <button type="button" class="kl-mode" data-mode="match" aria-pressed="false"><i class="bi bi-grid-3x2-gap" aria-hidden="true"></i> <span data-i18n="kl_mode_match">Match</span></button>
+            </div>
+            <div class="kl-switches">
+              <div class="kl-dir" role="group" aria-labelledby="kl-dir-label">
+                <span id="kl-dir-label" class="kl-dir-label" data-i18n="kl_first">Show first</span>
+                <button type="button" class="kl-dir-btn" data-dir="ko" aria-pressed="true" data-i18n="kl_dir_ko">Korean</button>
+                <button type="button" class="kl-dir-btn" data-dir="en" aria-pressed="false" data-i18n="kl_dir_en">Meaning</button>
+              </div>
+              <div class="kl-dir" role="group" aria-labelledby="kl-mean-label">
+                <span id="kl-mean-label" class="kl-dir-label" data-i18n="kl_mean_label">Meanings in</span>
+                <button type="button" class="kl-dir-btn" data-mean="en" aria-pressed="true" lang="en">English</button>
+                <button type="button" class="kl-dir-btn" data-mean="km" aria-pressed="false" lang="km">ខ្មែរ</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="kl-stage" class="kl-stage"></div>
+        </div>
+
+        <!-- Every word in the selection, by unit -->
+        <div class="kl-list-head">
+          <h2 data-i18n="kl_list_heading">Word list</h2>
+        </div>
+        <div id="kl-list" class="kl-list"></div>
+
+        <p class="kl-note"><i class="bi bi-info-circle" aria-hidden="true"></i> <span data-i18n="kl_note">Words are grouped by the topic of each unit in the KIIP textbooks (2020 edition). The lists were made for this page, so they may differ from your textbook's word list. Meanings are in English, and in Khmer for units that have it. Stars and progress are saved only in this browser.</span></p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <strong class="px-1 sitename" data-i18n="name_full">Siekny Hor</strong> <span data-i18n="footer_rights">All rights reserved</span>
+        </p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://www.linkedin.com/in/siekny-hor-862898151/"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        <span data-i18n="footer_designed">Designed by</span> <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top" data-i18n-aria="scroll_top"><i
+      class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
+  <a href="#" id="scroll-down" class="scroll-down d-flex align-items-center justify-content-center" aria-label="Scroll to bottom" data-i18n-aria="scroll_down"><i
+      class="bi bi-arrow-down-short" aria-hidden="true"></i></a>
+
+  <!-- Vendor JS Files (main.js needs AOS and GLightbox) -->
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/chat.js"></script>
+
+  <!-- Korean learning: words, then the page -->
+  <script src="assets/js/kiip-vocab.js"></script>
+  <script src="assets/js/korean-learning.js"></script>
+
+</body>
+
+</html>
