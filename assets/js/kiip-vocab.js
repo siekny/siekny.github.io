@@ -1505,36 +1505,7 @@ const KIIP_LEVELS = [
     units: [
       { file: 'assets/korean-learning/kiip/level4/lesson1.txt' },
       { file: 'assets/korean-learning/kiip/level4/lesson2.txt' },
-      { n: 3, ko: '생활 속의 과학', en: 'Science in daily life', words: `
-과학 | science
-원리 | principle
-발명 | invention
-발명품 | invention (device)
-발견 | discovery
-실험 | experiment
-연구 | research
-개발하다 | to develop
-인공 지능 | artificial intelligence (AI)
-로봇 | robot
-자율 주행 | self-driving
-전자레인지 | microwave oven
-보관하다 | to store; to keep
-온도 | temperature
-증발 | evaporation
-마찰 | friction
-압력 | pressure
-열 | heat; fever
-전기 | electricity
-에너지 | energy
-발전하다 | to develop; to advance
-효과 | effect
-적용하다 | to apply
-과학 기술 | science and technology
-첨단 | cutting-edge; high-tech
-원리를 이용하다 | to use a principle
-생활용품 | household goods
-편리해지다 | to become convenient
-` },
+      { file: 'assets/korean-learning/kiip/level4/lesson3.txt' },
       { n: 4, ko: '한국의 의례', en: 'Korean ceremonies', words: `
 의례 | rite; ceremony
 관혼상제 | the four ceremonies (coming of age, wedding, funeral, ancestral rites)

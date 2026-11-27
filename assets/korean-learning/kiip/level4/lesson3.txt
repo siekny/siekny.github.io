@@ -1,0 +1,86 @@
+3과: 생활 속의 과학 | Science in daily life | វិទ្យាសាស្ត្រក្នុងជីវិតប្រចាំថ្ងៃ
+
+[어휘 | Vocabulary | វាក្យសព្ទ]
+# 단어 | English | ខ្មែរ | 예문 | Example (English) | ឧទាហរណ៍ (ខ្មែរ)
+로봇 청소기 | robot vacuum cleaner | ម៉ាស៊ីនបូមធូលីរ៉ូបូត | 로봇 청소기가 알아서 방을 청소해 줘요. | The robot vacuum cleans the room by itself. | ម៉ាស៊ីនបូមធូលីរ៉ូបូតសម្អាតបន្ទប់ដោយខ្លួនឯង។
+인공 지능 스피커 | AI speaker; smart speaker | ឧបករណ៍បំពងសំឡេង AI | 인공 지능 스피커에게 오늘 날씨를 물어봤어요. | I asked the AI speaker about today's weather. | ខ្ញុំបានសួរឧបករណ៍បំពងសំឡេង AI អំពីអាកាសធាតុថ្ងៃនេះ។
+자율 주행차 | self-driving car | រថយន្តបើកបរដោយខ្លួនឯង | 자율 주행차를 타면 이동 중에도 쉴 수 있어요. | In a self-driving car, you can rest even while you travel. | បើជិះរថយន្តបើកបរដោយខ្លួនឯង អ្នកអាចសម្រាកបាន សូម្បីតែពេលកំពុងធ្វើដំណើរ។
+스리디(3D) | 3D; three-dimensional (3D 프린터: 3D printer) | 3D; បីវិមាត្រ | 3D 프린터로 작은 장난감을 만들었어요. | I made a small toy with a 3D printer. | ខ្ញុំបានធ្វើប្រដាប់ក្មេងលេងតូចមួយ ដោយប្រើម៉ាស៊ីនបោះពុម្ព 3D។
+드론 | drone | ដ្រូន | 드론으로 하늘에서 사진을 찍었어요. | I took photos from the sky with a drone. | ខ្ញុំបានថតរូបពីលើមេឃដោយប្រើដ្រូន។
+가상 현실(VR) 게임 | virtual reality (VR) game | ហ្គេមការពិតនិម្មិត (VR) | 가상 현실 게임으로 거실에서 축구를 했어요. | I played soccer in the living room with a VR game. | ខ្ញុំបានលេងបាល់ទាត់ក្នុងបន្ទប់ទទួលភ្ញៀវ តាមរយៈហ្គេម VR។
+무인 편의점 | unmanned convenience store | ហាងទំនិញងាយស្រួលគ្មានបុគ្គលិក | 무인 편의점에서는 직원 없이 혼자 계산해요. | At an unmanned convenience store, you pay by yourself without staff. | នៅហាងទំនិញងាយស្រួលគ្មានបុគ្គលិក អ្នកគិតលុយដោយខ្លួនឯង។
+모바일 앱 | mobile app | កម្មវិធីទូរស័ព្ទ | 모바일 앱으로 버스 도착 시간을 확인해요. | I check bus arrival times with a mobile app. | ខ្ញុំពិនិត្យម៉ោងឡានក្រុងមកដល់ តាមកម្មវិធីទូរស័ព្ទ។
+체중계 | (bathroom) scale | ជញ្ជីងថ្លឹងទម្ងន់ | 아침마다 체중계에 올라가서 몸무게를 재요. | Every morning I step on the scale and check my weight. | រៀងរាល់ព្រឹក ខ្ញុំឡើងលើជញ្ជីង ដើម្បីថ្លឹងទម្ងន់។
+공기 청정기 | air purifier | ម៉ាស៊ីនបន្សុទ្ធខ្យល់ | 미세 먼지가 심한 날에는 공기 청정기를 켜요. | On days with heavy fine dust, I turn on the air purifier. | នៅថ្ងៃដែលធូលីល្អិតខ្លាំង ខ្ញុំបើកម៉ាស៊ីនបន្សុទ្ធខ្យល់។
+조종하다 | to operate; to control (a machine) | បញ្ជា (ម៉ាស៊ីន); បើកបរ | 아이가 리모컨으로 드론을 조종해요. | The child controls the drone with a remote control. | ក្មេងបញ្ជាដ្រូនដោយប្រើតេឡេបញ្ជា។
+치료하다 | to treat; to cure | ព្យាបាល | 로봇을 이용해서 환자를 치료하는 병원도 있어요. | There are even hospitals that use robots to treat patients. | មានមន្ទីរពេទ្យខ្លះដែលប្រើរ៉ូបូតដើម្បីព្យាបាលអ្នកជំងឺ។
+수집하다 | to collect; to gather | ប្រមូល | 이 앱은 사용자의 건강 정보를 수집해요. | This app collects users' health information. | កម្មវិធីនេះប្រមូលព័ត៌មានសុខភាពរបស់អ្នកប្រើប្រាស់។
+분석하다 | to analyze | វិភាគ | 인공 지능이 데이터를 분석해서 결과를 알려 줘요. | AI analyzes the data and tells you the result. | បញ្ញាសិប្បនិម្មិតវិភាគទិន្នន័យ ហើយប្រាប់លទ្ធផល។
+활용하다 | to make use of; to utilize | ប្រើប្រាស់; យកមកប្រើ | 스마트폰을 활용해서 한국어를 공부해요. | I study Korean by making use of my smartphone. | ខ្ញុំរៀនភាសាកូរ៉េ ដោយប្រើប្រាស់ស្មាតហ្វូន។
+지능형 | intelligent; smart | ឆ្លាតវៃ | 지능형 로봇이 사람 대신 위험한 일을 해요. | Intelligent robots do dangerous work instead of people. | រ៉ូបូតឆ្លាតវៃធ្វើការងារគ្រោះថ្នាក់ជំនួសមនុស្ស។
+응답하다 | to respond; to answer | ឆ្លើយតប | 스피커에게 질문하면 바로 응답해요. | When you ask the speaker a question, it responds right away. | ពេលសួរឧបករណ៍បំពងសំឡេង វាឆ្លើយតបភ្លាមៗ។
+제어하다 | to control | គ្រប់គ្រង; បញ្ជា | 휴대 전화로 집 안의 불을 제어할 수 있어요. | You can control the lights at home with your phone. | អ្នកអាចបញ្ជាភ្លើងក្នុងផ្ទះ ដោយប្រើទូរស័ព្ទដៃ។
+체험하다 | to experience (first-hand) | ពិសោធផ្ទាល់; សាកល្បង | 과학관에서 가상 현실을 체험했어요. | I experienced virtual reality at the science museum. | ខ្ញុំបានសាកល្បងការពិតនិម្មិតនៅសារមន្ទីរវិទ្យាសាស្ត្រ។
+작동하다 | to operate; to work (of a machine) | ដំណើរការ | 세탁기가 갑자기 작동하지 않아요. | The washing machine suddenly stopped working. | ម៉ាស៊ីនបោកខោអាវស្រាប់តែមិនដំណើរការ។
+끊임없이 | constantly; endlessly | ឥតឈប់ឈរ | 과학 기술은 끊임없이 발전하고 있어요. | Science and technology are constantly advancing. | វិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាកំពុងរីកចម្រើនឥតឈប់ឈរ។
+발전하다 | to develop; to advance | រីកចម្រើន; អភិវឌ្ឍ | 한국의 교통은 많이 발전했어요. | Transportation in Korea has developed a lot. | ការដឹកជញ្ជូននៅកូរ៉េបានរីកចម្រើនច្រើន។
+개발하다 | to develop (a product or technology) | បង្កើត; អភិវឌ្ឍ | 그 회사는 새로운 앱을 개발했어요. | That company developed a new app. | ក្រុមហ៊ុននោះបានបង្កើតកម្មវិធីថ្មីមួយ។
+주목받다 | to attract attention | ទទួលបានការចាប់អារម្មណ៍ | 요즘 인공 지능 기술이 주목받고 있어요. | AI technology is getting a lot of attention these days. | សព្វថ្ងៃ បច្ចេកវិទ្យាបញ្ញាសិប្បនិម្មិតកំពុងទទួលបានការចាប់អារម្មណ៍។
+기대하다 | to look forward to; to expect | រំពឹង; ទន្ទឹងរង់ចាំ | 새로운 기술이 우리 생활을 어떻게 바꿀지 기대돼요. | I'm looking forward to seeing how new technology will change our lives. | ខ្ញុំទន្ទឹងរង់ចាំមើលថា បច្ចេកវិទ្យាថ្មីនឹងផ្លាស់ប្តូរជីវិតយើងយ៉ាងដូចម្តេច។
+당황하다 | to be flustered; to be at a loss | ភ័ន្តច្រឡំ; ទាល់គំនិត | 키오스크 사용법을 몰라서 당황했어요. | I was flustered because I didn't know how to use the kiosk. | ខ្ញុំភ័ន្តច្រឡំ ព្រោះមិនដឹងពីរបៀបប្រើម៉ាស៊ីនកម្មង់ (kiosk)។
+행위 | act; action | ទង្វើ; សកម្មភាព | 운전 중에 휴대폰을 보는 행위는 위험해요. | Looking at your phone while driving is a dangerous act. | ទង្វើមើលទូរស័ព្ទពេលបើកបរគឺគ្រោះថ្នាក់។
+간편하다 | simple; easy; convenient | ងាយស្រួល; សាមញ្ញ | 모바일 앱으로 결제하면 간편해요. | Paying with a mobile app is easy. | ការបង់ប្រាក់តាមកម្មវិធីទូរស័ព្ទគឺងាយស្រួល។
+최신 | latest; newest | ចុងក្រោយបំផុត; ទំនើបបំផុត | 최신 스마트폰은 기능이 아주 많아요. | The latest smartphones have lots of features. | ស្មាតហ្វូនជំនាន់ចុងក្រោយមានមុខងារច្រើនណាស់។
+취침 | going to bed; sleep | ការចូលគេង | 취침 전에는 휴대폰을 보지 않는 게 좋아요. | It's better not to look at your phone before going to bed. | មុនចូលគេង មិនគួរមើលទូរស័ព្ទទេ។
+소방차 | fire truck | ឡានពន្លត់អគ្គិភ័យ | 소방차가 빠르게 불이 난 곳으로 갔어요. | The fire truck rushed to the place where the fire broke out. | ឡានពន្លត់អគ្គិភ័យបានទៅដល់កន្លែងឆេះយ៉ាងលឿន។
+척척 | readily; smoothly (doing things well without trouble) | យ៉ាងរហ័សរហួន; យ៉ាងស្ទាត់ | 우리 아이는 숙제를 혼자 척척 해요. | My child does homework alone without any trouble. | កូនខ្ញុំធ្វើកិច្ចការផ្ទះម្នាក់ឯងយ៉ាងរហ័សរហួន។
+구석구석 | every nook and cranny; all over | គ្រប់កៀនគ្រប់ជ្រុង | 로봇 청소기가 방을 구석구석 청소해요. | The robot vacuum cleans every corner of the room. | ម៉ាស៊ីនបូមធូលីរ៉ូបូតសម្អាតបន្ទប់គ្រប់កៀនគ្រប់ជ្រុង។
+관광지 | tourist attraction | តំបន់ទេសចរណ៍ | 경주는 유명한 관광지예요. | Gyeongju is a famous tourist destination. | គ្យងជូ គឺជាតំបន់ទេសចរណ៍ដ៏ល្បី។
+온돌 | ondol (Korean underfloor heating) | អុនដុល (ប្រព័ន្ធកម្តៅក្រោមកម្រាលផ្ទះកូរ៉េ) | 할머니 댁은 온돌방이라서 겨울에도 따뜻해요. | My grandmother's house has ondol rooms, so it's warm even in winter. | ផ្ទះជីដូនខ្ញុំមានបន្ទប់អុនដុល ដូច្នេះកក់ក្តៅសូម្បីតែរដូវរងា។
+난방 | heating | ការកម្តៅផ្ទះ | 겨울에는 난방비가 많이 나와요. | Heating bills are high in winter. | នៅរដូវរងា ថ្លៃកម្តៅផ្ទះខ្ពស់។
+아궁이 | agungi (traditional fire hole of an ondol, also used as a stove) | អាគុងអ៊ី (ចង្ក្រានដុតភ្លើងបែបបុរាណ) | 옛날에는 아궁이에 나무로 불을 땠어요. | In the old days, people made fires with wood in the agungi. | កាលពីមុន គេដុតភ្លើងដោយអុសក្នុងអាគុងអ៊ី។
+구들 | gudeul (flat stones under an ondol floor) | គូដឹល (ថ្មរាបក្រោមកម្រាលបន្ទប់) | 구들이 따뜻해서 방바닥이 오랫동안 따뜻해요. | The gudeul stones stay warm, so the floor stays warm for a long time. | ថ្មគូដឹលនៅក្តៅ ដូច្នេះកម្រាលបន្ទប់ក្តៅបានយូរ។
+깔다 | to spread; to lay (out) | ក្រាល | 바닥에 이불을 깔고 잤어요. | I laid out a blanket on the floor and slept. | ខ្ញុំក្រាលភួយលើកម្រាល ហើយគេង។
+돌 | stone; rock | ថ្ម | 이 다리는 돌로 만들었어요. | This bridge is made of stone. | ស្ពាននេះធ្វើពីថ្ម។
+연기 | smoke | ផ្សែង | 부엌에서 연기가 나서 창문을 열었어요. | Smoke was coming from the kitchen, so I opened the window. | មានផ្សែងចេញពីផ្ទះបាយ ដូច្នេះខ្ញុំបើកបង្អួច។
+빠져나가다 | to get out; to escape | ចេញទៅក្រៅ; រត់ចេញ | 창문을 열면 나쁜 공기가 밖으로 빠져나가요. | If you open the window, the bad air goes out. | បើបើកបង្អួច ខ្យល់មិនល្អនឹងចេញទៅក្រៅ។
+통로 | passage; passageway | ច្រក; ផ្លូវឆ្លងកាត់ | 이 통로로 가면 지하철역이 나와요. | If you go through this passage, you'll come to the subway station. | បើដើរតាមច្រកនេះ អ្នកនឹងទៅដល់ស្ថានីយរថភ្លើងក្រោមដី។
+굴뚝 | chimney | បំពង់ផ្សែង | 굴뚝에서 하얀 연기가 나와요. | White smoke is coming out of the chimney. | ផ្សែងពណ៌សចេញពីបំពង់ផ្សែង។
+이루어지다 | to be made up of; to come true | ផ្សំឡើងដោយ; សម្រេចបាន | 우리 팀은 다섯 명으로 이루어져 있어요. | Our team is made up of five people. | ក្រុមយើងផ្សំឡើងដោយមនុស្សប្រាំនាក់។
+온기 | warmth | ភាពកក់ក្តៅ | 방에 아직 온기가 남아 있어요. | There's still some warmth left in the room. | នៅមានភាពកក់ក្តៅនៅក្នុងបន្ទប់។
+견디다 | to endure; to bear | ទ្រាំ; អត់ធន់ | 한국의 추운 겨울을 견디기가 힘들었어요. | It was hard to endure Korea's cold winter. | ការទ្រាំនឹងរដូវរងាត្រជាក់នៅកូរ៉េ គឺពិបាកណាស់។
+솥 | (iron) pot; cauldron | ឆ្នាំងធំ; ឆ្នាំងដែក | 할머니는 큰 솥에 밥을 하셨어요. | My grandmother cooked rice in a big pot. | ជីដូនខ្ញុំដាំបាយក្នុងឆ្នាំងធំ។
+일석이조 | killing two birds with one stone | បាញ់មួយគ្រាប់ ត្រូវចាបពីរ | 걸어서 출근하면 운동도 하고 돈도 아끼니까 일석이조예요. | Walking to work gives me exercise and saves money, so it kills two birds with one stone. | ការដើរទៅធ្វើការ បានទាំងហាត់ប្រាណ និងសន្សំលុយ គឺបាញ់មួយគ្រាប់ត្រូវចាបពីរ។
+전과 다르게 | unlike before | ខុសពីមុន | 요즘은 전과 다르게 현금보다 카드를 많이 써요. | These days, unlike before, people use cards more than cash. | សព្វថ្ងៃ ខុសពីមុន មនុស្សប្រើកាតច្រើនជាងសាច់ប្រាក់។
+공통점 | something in common; similarity | ចំណុចដូចគ្នា | 저와 친구는 공통점이 많아요. | My friend and I have a lot in common. | ខ្ញុំ និងមិត្តភក្តិមានចំណុចដូចគ្នាច្រើន។
+냉방 | air conditioning; cooling | ការធ្វើឱ្យត្រជាក់; ម៉ាស៊ីនត្រជាក់ | 여름에는 지하철 냉방이 잘 돼요. | The subway is well air-conditioned in summer. | នៅរដូវក្តៅ រថភ្លើងក្រោមដីមានម៉ាស៊ីនត្រជាក់ល្អ។
+발명 | invention | ការបង្កើតថ្មី; ការច្នៃប្រឌិត | 전화의 발명으로 멀리 있는 사람과 이야기할 수 있게 되었어요. | Thanks to the invention of the telephone, we can talk with people far away. | ដោយសារការបង្កើតទូរស័ព្ទ យើងអាចនិយាយជាមួយមនុស្សនៅឆ្ងាយបាន។
+발견 | discovery | ការរកឃើញ | 새로운 약의 발견으로 많은 사람이 살았어요. | The discovery of a new medicine saved many people. | ការរកឃើញថ្នាំថ្មីបានជួយសង្គ្រោះមនុស្សជាច្រើន។
+증발 | evaporation | ការហួត | 더운 날에는 물의 증발이 빨라요. | Water evaporates faster on hot days. | នៅថ្ងៃក្តៅ ទឹកហួតលឿន។
+압력 | pressure | សម្ពាធ | 압력 밥솥으로 밥을 하면 빨리 돼요. | Rice cooks quickly in a pressure cooker. | បើដាំបាយដោយឆ្នាំងសម្ពាធ បាយឆ្អិនលឿន។
+첨단 | cutting-edge; high-tech | ទំនើបបំផុត; បច្ចេកវិទ្យាខ្ពស់ | 이 공장은 첨단 기술로 자동차를 만들어요. | This factory makes cars with cutting-edge technology. | រោងចក្រនេះផលិតរថយន្តដោយប្រើបច្ចេកវិទ្យាទំនើបបំផុត។
+원리 | principle | គោលការណ៍ | 냉장고가 작동하는 원리를 배웠어요. | I learned the principle of how a refrigerator works. | ខ្ញុំបានរៀនពីគោលការណ៍ដំណើរការរបស់ទូទឹកកក។
+발명품 | invention (an invented thing) | វត្ថុច្នៃប្រឌិត | 세탁기는 생활을 편리하게 만든 발명품이에요. | The washing machine is an invention that made life convenient. | ម៉ាស៊ីនបោកខោអាវ គឺជាវត្ថុច្នៃប្រឌិតដែលធ្វើឱ្យជីវិតងាយស្រួល។
+마찰 | friction | ការកកិត | 손을 비비면 마찰 때문에 따뜻해져요. | When you rub your hands together, they get warm because of friction. | ពេលត្រដុសដៃ ដៃនឹងក្តៅដោយសារការកកិត។
+효과 | effect | ប្រសិទ្ធភាព; ផលប៉ះពាល់ | 이 약은 효과가 빨라요. | This medicine works quickly. | ថ្នាំនេះមានប្រសិទ្ធភាពលឿន។
+
+[예문 | Example sentences | ប្រយោគឧទាហរណ៍]
+하늘 위를 나는 소방차 ~ 드론! | A fire truck that flies in the sky: the drone! | ឡានពន្លត់អគ្គិភ័យដែលហោះលើមេឃ ~ ដ្រូន!
+사람 대신 ~ 지능형 로봇! | Working instead of people: the intelligent robot! | ធ្វើការជំនួសមនុស្ស ~ រ៉ូបូតឆ្លាតវៃ!
+집 안의 모든 전자 제품을 내 손안에서 ~ 사물 인터넷! | Every electronic device at home in the palm of my hand: the Internet of Things! | ឧបករណ៍អេឡិចត្រូនិកទាំងអស់ក្នុងផ្ទះ នៅក្នុងបាតដៃខ្ញុំ ~ អ៊ីនធឺណិតនៃវត្ថុ!
+알아서 척척 ~ 구석구석 깨끗하게 ~ 로봇 청소기! | Does the job by itself and cleans every corner: the robot vacuum! | ធ្វើការដោយខ្លួនឯងយ៉ាងរហ័ស ~ សម្អាតគ្រប់កៀនគ្រប់ជ្រុង ~ ម៉ាស៊ីនបូមធូលីរ៉ូបូត!
+운전 중 휴식을 ~ 자율 주행! | Rest while you drive: self-driving! | សម្រាកពេលកំពុងបើកបរ ~ ការបើកបរដោយខ្លួនឯង!
+거실에서 축구를 즐기는 ~ 가상 현실! | Enjoy soccer in your living room: virtual reality! | លេងបាល់ទាត់នៅបន្ទប់ទទួលភ្ញៀវ ~ ការពិតនិម្មិត!
+
+[참고 | Notes | កំណត់សម្គាល់]
+우리 사회는 끊임없이 발전하고 있다. 사람들은 더 나은 삶을 위해 새로운 것을 개발하고 기술을 발전시킨다. 최근에는 현실과 가상의 세계, 그리고 모든 사물을 하나로 연결하려는 움직임이 나타나고 있다. 예전에는 사람이 직접 모든 일을 하곤 했지만 요즘은 과학 기술이 사람의 일을 대신해 준다. 어떠한 기술이 이런 일을 가능하게 만들어 줄까요? | Our society is constantly developing. People develop new things and advance technology for a better life. Recently, there has been a movement to connect the real and virtual worlds, and all things, into one. In the past, people used to do all the work themselves, but these days science and technology do people's work for them. What technologies make this possible? | សង្គមយើងកំពុងអភិវឌ្ឍឥតឈប់ឈរ។ មនុស្សបង្កើតរបស់ថ្មីៗ និងអភិវឌ្ឍបច្ចេកវិទ្យា ដើម្បីជីវិតដែលប្រសើរជាងមុន។ ថ្មីៗនេះ មានចលនាភ្ជាប់ពិភពពិត និងពិភពនិម្មិត ព្រមទាំងវត្ថុទាំងអស់ឱ្យទៅជាតែមួយ។ កាលពីមុន មនុស្សធ្លាប់ធ្វើការងារទាំងអស់ដោយខ្លួនឯង ប៉ុន្តែសព្វថ្ងៃ វិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាធ្វើការងារជំនួសមនុស្ស។ តើបច្ចេកវិទ្យាអ្វីខ្លះដែលធ្វើឱ្យរឿងនេះអាចទៅរួច?
+
+인공 지능은 음성으로 정보 검색이 가능하다. 인공 지능 스피커는 궁금한 것을 말하면 알아서 대답해 준다. 예를 들어 오늘의 날씨나 일정 등을 물어보면 바로 응답한다. 또한 최근 많이 사용되는 로봇 청소기 외에 의료 분야에서도 로봇이 주목받고 있다. 실버 로봇은 몸이 불편한 노인들의 식사와 샤워를 돕기도 한다. 사물 인터넷은 휴대 전화 하나로 집 안의 모든 것을 제어할 수 있다. 예를 들어 휴대 전화로 불을 켜거나 끄고 창문을 열거나 닫을 수 있다. 가상 현실은 우리가 실제처럼 보고, 듣고, 느낄 수 있게 하는 기술이다. 집에서도 가상 현실 기기를 이용해서 가고 싶은 관광지를 가상 현실 속에서 체험할 수 있다. | With artificial intelligence, you can search for information by voice. An AI speaker answers by itself when you say what you want to know. For example, if you ask about today's weather or your schedule, it responds right away. Besides the robot vacuums widely used these days, robots are also attracting attention in the medical field. Silver robots even help elderly people with limited mobility eat and shower. With the Internet of Things, you can control everything in your home with just one phone. For example, you can turn the lights on or off and open or close the windows with your phone. Virtual reality is a technology that lets us see, hear and feel things as if they were real. Even at home, you can use a VR device to experience, in virtual reality, a tourist attraction you want to visit. | តាមរយៈបញ្ញាសិប្បនិម្មិត អ្នកអាចស្វែងរកព័ត៌មានដោយប្រើសំឡេង។ ឧបករណ៍បំពងសំឡេង AI ឆ្លើយដោយខ្លួនឯង ពេលអ្នកនិយាយពីអ្វីដែលចង់ដឹង។ ឧទាហរណ៍ បើសួរអំពីអាកាសធាតុ ឬកាលវិភាគថ្ងៃនេះ វាឆ្លើយតបភ្លាមៗ។ ក្រៅពីម៉ាស៊ីនបូមធូលីរ៉ូបូតដែលគេប្រើច្រើនសព្វថ្ងៃ រ៉ូបូតក៏កំពុងទទួលបានការចាប់អារម្មណ៍ក្នុងវិស័យវេជ្ជសាស្ត្រដែរ។ រ៉ូបូតសម្រាប់មនុស្សចាស់ ថែមទាំងជួយមនុស្សចាស់ដែលពិបាកធ្វើចលនា ក្នុងការញ៉ាំអាហារ និងងូតទឹកផងដែរ។ តាមរយៈអ៊ីនធឺណិតនៃវត្ថុ អ្នកអាចបញ្ជាអ្វីៗទាំងអស់ក្នុងផ្ទះ ដោយប្រើតែទូរស័ព្ទដៃមួយ។ ឧទាហរណ៍ អ្នកអាចបើក ឬបិទភ្លើង និងបើក ឬបិទបង្អួច ដោយប្រើទូរស័ព្ទ។ ការពិតនិម្មិត គឺជាបច្ចេកវិទ្យាដែលធ្វើឱ្យយើងអាចមើល ស្តាប់ និងមានអារម្មណ៍ដូចជារឿងពិត។ សូម្បីតែនៅផ្ទះ អ្នកក៏អាចប្រើឧបករណ៍ VR ដើម្បីសាកល្បងទៅលេងតំបន់ទេសចរណ៍ដែលចង់ទៅ ក្នុងពិភពនិម្មិតបានដែរ។
+
+그동안 기술의 개발과 발전은 우리의 삶을 편리하게 만들어 왔다. 이제 사람들은 새로운 기술이 앞으로의 사회를 어떻게 바꾸어 갈지 기대하고 있다. | Until now, the development and advancement of technology have made our lives convenient. Now people look forward to seeing how new technology will change society in the future. | រហូតមកដល់ពេលនេះ ការបង្កើត និងការរីកចម្រើននៃបច្ចេកវិទ្យាបានធ្វើឱ្យជីវិតយើងងាយស្រួល។ ឥឡូវនេះ មនុស្សកំពុងទន្ទឹងរង់ចាំមើលថា បច្ចេកវិទ្យាថ្មីនឹងផ្លាស់ប្តូរសង្គមនាពេលអនាគតយ៉ាងដូចម្តេច។
+
+세탁기: 1) 나오기 전: 시간이 오래 걸리고 많은 양의 물이 필요했다. 손으로 직접 빨래를 하니까 허리와 어깨가 아파서 너무 힘들었다. 2) 나온 후: 빨래를 세탁기에 돌리고 다른 일을 할 수 있어서 시간을 절약할 수 있다. | Washing machine: 1) Before it came out: laundry took a long time and needed a lot of water. Washing clothes by hand hurt your back and shoulders, so it was very hard. 2) After it came out: you can put the laundry in the washing machine and do other things, so you save time. | ម៉ាស៊ីនបោកខោអាវ៖ 1) មុនពេលមានម៉ាស៊ីន៖ ការបោកខោអាវចំណាយពេលយូរ ហើយត្រូវការទឹកច្រើន។ ការបោកដោយដៃធ្វើឱ្យឈឺខ្នង និងស្មា ដូច្នេះពិបាកណាស់។ 2) ក្រោយពេលមានម៉ាស៊ីន៖ អ្នកអាចដាក់ខោអាវក្នុងម៉ាស៊ីនបោក ហើយធ្វើការងារផ្សេង ដូច្នេះអាចសន្សំពេលវេលាបាន។
+
+온돌은 한국의 전통적인 난방 방식이다. 온돌은 불을 때는 아궁이, 아궁이에서 나온 열기로 방을 따뜻하게 만드는 구들(방바닥 아래에 까는 넓은 돌), 연기가 밖으로 빠져나가는 통로인 굴뚝으로 이루어진다. | Ondol is Korea's traditional heating system. It is made up of the agungi, where the fire is made; the gudeul (wide stones laid under the floor), which warm the room with heat from the agungi; and the chimney, the passage through which smoke escapes outside. | អុនដុល គឺជាប្រព័ន្ធកម្តៅផ្ទះតាមប្រពៃណីរបស់កូរ៉េ។ អុនដុលផ្សំឡើងដោយ អាគុងអ៊ី ជាកន្លែងដុតភ្លើង គូដឹល (ថ្មរាបធំៗដែលក្រាលនៅក្រោមកម្រាលបន្ទប់) ដែលធ្វើឱ្យបន្ទប់កក់ក្តៅដោយកម្តៅពីអាគុងអ៊ី និងបំពង់ផ្សែង ដែលជាច្រកឱ្យផ្សែងចេញទៅក្រៅ។
+온돌은 구들이 오랫동안 온기를 지니기 때문에 한국 사람들은 춥고 긴 겨울밤에도 추위를 견딜 수 있었다. 이뿐만 아니라 아궁이 위에 솥을 걸어 놓고 밥을 하거나 아궁이 불을 이용하여 요리를 할 수 있기 때문에 온돌은 일석이조이다. | Because the gudeul stones of an ondol hold warmth for a long time, Koreans could endure the cold even on long, cold winter nights. Not only that, a pot could be set over the agungi to cook rice, or its fire used for cooking, so ondol killed two birds with one stone. | ដោយសារថ្មគូដឹលរបស់អុនដុលរក្សាកម្តៅបានយូរ ជនជាតិកូរ៉េអាចទ្រាំនឹងភាពត្រជាក់ សូម្បីតែក្នុងយប់រដូវរងាដ៏វែង និងត្រជាក់។ មិនត្រឹមតែប៉ុណ្ណោះ គេអាចដាក់ឆ្នាំងលើអាគុងអ៊ី ដើម្បីដាំបាយ ឬប្រើភ្លើងអាគុងអ៊ីដើម្បីធ្វើម្ហូបបាន ដូច្នេះអុនដុលគឺបាញ់មួយគ្រាប់ត្រូវចាបពីរ។
+이렇게 온돌에 익숙해진 한국 사람들은 지금도 방바닥을 데우는 방식으로 난방을 하고 있다. 다만 전과는 다르게 아궁이에 불을 때는 방식이 아니라 보일러를 이용하여 뜨거운 물이 방바닥 아래를 흐르게 하는 방식을 쓰고 있다. | Used to ondol in this way, Koreans still heat their homes today by warming the floor. But unlike before, instead of making a fire in the agungi, they use a boiler to send hot water flowing under the floor. | ដោយសារស៊ាំនឹងអុនដុលបែបនេះ ជនជាតិកូរ៉េសព្វថ្ងៃនៅតែកម្តៅផ្ទះដោយធ្វើឱ្យកម្រាលបន្ទប់ក្តៅ។ ប៉ុន្តែខុសពីមុន គេមិនដុតភ្លើងក្នុងអាគុងអ៊ីទៀតទេ គឺប្រើឡចំហាយ (boiler) ដើម្បីឱ្យទឹកក្តៅហូរនៅក្រោមកម្រាលបន្ទប់។
